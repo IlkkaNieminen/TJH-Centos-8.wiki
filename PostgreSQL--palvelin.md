@@ -1,0 +1,17 @@
+# Käyttöjärjestelmä
+Käyttöjärjestelmäksi asennettiin Centos 8 64-bit (X:\lnx\CentOS\CentOS-8.2.2004-x86_64-dvd1.iso)
+
+## Hallintasovellukset
+
+Palveluiden ja konfiguraatioiden hallintaa varten asennettiin Webmin-sovellus.
+
+Webmin-repositorion määrittely: `sudo nano /etc/yum.repos.d/webmin.repo`. Tiedostoon lisätään seuraavat rivit:
+
+```
+[Webmin]
+name=Webmin Distribution Neutral
+#baseurl=https://download.webmin.com/download/yum
+mirrorlist=https://download.webmin.com/download/yum/mirrorlist
+enabled=1
+```
+Lisätään repositorion salausavain järjestelmän avainrenkaaseen: `sudo rpm --import http://www.webmin.com/jcameron-key.asc`
