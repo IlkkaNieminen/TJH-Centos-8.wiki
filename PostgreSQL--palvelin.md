@@ -15,3 +15,5 @@ mirrorlist=https://download.webmin.com/download/yum/mirrorlist
 enabled=1
 ```
 Lisätään repositorion salausavain järjestelmän avainrenkaaseen: `sudo rpm --import http://www.webmin.com/jcameron-key.asc`
+
+Asennetaan Webmin: `sudo dnf install webmin`
