@@ -29,6 +29,6 @@ sudo firewall-cmd --runtime-to-permanent
 Webmin avataan selaimella osoitteessa https://oma IP-osoite:10000/
 
 # Tietokantapalvelin
-Tietokantapalvelimeksi asennettiin EDB:n PostgreSQL versio 12. Linkki osoitteessa:
+Tietokantapalvelimeksi asennettiin EDB:n PostgreSQL versio 12. Kattava asennusohje osoitteessa:
 
 https://www.enterprisedb.com/edb-docs/static/docs/epas/12/EDB_Postgres_Advanced_Server_Installation_Guide_Linux_v12.pdf
