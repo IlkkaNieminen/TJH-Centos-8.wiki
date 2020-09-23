@@ -17,3 +17,13 @@ enabled=1
 Lisätään repositorion salausavain järjestelmän avainrenkaaseen: `sudo rpm --import http://www.webmin.com/jcameron-key.asc`
 
 Asennetaan Webmin: `sudo dnf install webmin`
+
+Tarvittaessa luodaan reikä palomuuriin porttiin 10000:
+
+```
+sudo firewall-cmd --zone=public --add-port=10000/tcp
+
+sudo firewall-cmd --runtime-to-permanent
+```
+
+Webmin avataan selaimella osoitteessa https://oma IP-osoite:10000/
